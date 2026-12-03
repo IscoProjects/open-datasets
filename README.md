@@ -1,8 +1,6 @@
 # open-datasets
 Repositorio centralizado de conjuntos de datos en formato CSV para prácticas académicas y proyectos abiertos.
 
-**URL Base:** `https://raw.githubusercontent.com/IscoProjects/open-datasets/main/datasets/`
-
 ---
 
 ## Catálogo de Datasets
@@ -10,6 +8,7 @@ Repositorio centralizado de conjuntos de datos en formato CSV para prácticas ac
 | Archivo | Dimensiones | Fuente | Enlace Raw |
 | :--- | :---: | :--- | :--- |
 | `superstore_sales.csv` | 9,800 × 18 | Kaggle (Superstore Sales) | `https://raw.githubusercontent.com/IscoProjects/open-datasets/main/datasets/superstore_sales.csv` |
+| `us_flights_network.csv` | 5,348 × 11 | Vega Datasets (`flights_airport` + `airports`) | `https://raw.githubusercontent.com/IP/open-datasets/refs/heads/main/datasets/us_flights_network.csv` |
 
 ---
 
@@ -21,4 +20,12 @@ Repositorio centralizado de conjuntos de datos en formato CSV para prácticas ac
   * **Pedido y envío:** `Row ID`, `Order ID`, `Order Date`, `Ship Date`, `Ship Mode`.
   * **Cliente y ubicación:** `Customer ID`, `Customer Name`, `Segment`, `Country`, `City`, `State`, `Postal Code`, `Region`.
   * **Producto y monto:** `Product ID`, `Category`, `Sub-Category`, `Product Name`, `Sales`.
-* **Enlace directo:** `https://raw.githubusercontent.com/IscoProjects/open-datasets/main/datasets/superstore_sales.csv`
+* **Enlace directo:** `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/superstore_sales.csv`
+
+### `us_flights_network.csv`
+* **Descripción:** Registro relacional de rutas aéreas comerciales entre aeropuertos de Estados Unidos, enriquecido con ubicación administrativa y coordenadas geográficas (WGS84) de origen y destino.
+* **Contenido (11 variables):**
+  * **Origen:** `origin` (código IATA), `origin_city`, `origin_state`, `origin_lat`, `origin_lon`.
+  * **Destino:** `destination` (código IATA), `dest_city`, `dest_state`, `dest_lat`, `dest_lon`.
+  * **Volumen:** `count` (cantidad de vuelos registrados en la ruta).
+* **Enlace directo:** `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/us_flights_network.csv`
