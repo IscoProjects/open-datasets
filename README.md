@@ -7,8 +7,8 @@ Repositorio centralizado de conjuntos de datos en formato CSV para prácticas ac
 
 | Archivo | Dimensiones | Fuente | Enlace Raw |
 | :--- | :---: | :--- | :--- |
-| `superstore_sales.csv` | 9,800 × 18 | Kaggle (Superstore Sales) | `https://raw.githubusercontent.com/IscoProjects/open-datasets/main/datasets/superstore_sales.csv` |
-| `us_flights_network.csv` | 5,348 × 11 | Vega Datasets (`flights_airport` + `airports`) | `https://raw.githubusercontent.com/IP/open-datasets/refs/heads/main/datasets/us_flights_network.csv` |
+| `superstore_sales.csv` | 9,800 × 18 | Kaggle (Superstore Sales) | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/superstore_sales.csv` |
+| `us_flights_network.csv` | 5,348 × 11 | Vega Datasets (`flights_airport` + `airports`) | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/us_flights_network.csv` |
 
 ---
 
