@@ -9,6 +9,9 @@ Repositorio centralizado de conjuntos de datos en formato CSV para prácticas ac
 | :--- | :---: | :--- | :--- |
 | `superstore_sales.csv` | 9,800 × 18 | Kaggle (Superstore Sales) | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/superstore_sales.csv` |
 | `us_flights_network.csv` | 5,348 × 11 | Vega Datasets (`flights_airport` + `airports`) | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/us_flights_network.csv` |
+| `ventas_mensuales.csv` | 36 × 7 | Sintético / Académico | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/ventas_mensuales.csv` |
+| `ventas_sucursales.csv` | 500 × 8 | Sintético / Académico | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/ventas_sucursales.csv` |
+| `ventas_detalle.csv` | 300 × 8 | Sintético / Académico | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/ventas_detalle.csv` |
 
 ---
 
@@ -29,3 +32,24 @@ Repositorio centralizado de conjuntos de datos en formato CSV para prácticas ac
   * **Destino:** `destination` (código IATA), `dest_city`, `dest_state`, `dest_lat`, `dest_lon`.
   * **Volumen:** `count` (cantidad de vuelos registrados en la ruta).
 * **Enlace directo:** `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/us_flights_network.csv`
+
+### `ventas_mensuales.csv`
+* **Descripción:** Serie mensual agregada de ventas por línea de producto y total consolidado correspondiente al periodo comprendido entre enero de 2023 y diciembre de 2025 (36 meses).
+* **Contenido (7 variables):**
+  * **Dimensión temporal:** `periodo` (`YYYY-MM`), `anio`, `mes`.
+  * **Montos de venta:** `ventas_producto_a`, `ventas_producto_b`, `ventas_producto_c`, `ventas_totales`.
+* **Enlace directo:** `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/ventas_mensuales.csv`
+
+### `ventas_sucursales.csv`
+* **Descripción:** Registro operativo y comercial de 500 transacciones distribuidas en tres sucursales (*Norte*, *Sur*, *Centro*), cinco categorías de productos tecnológicos y tres métodos de pago.
+* **Contenido (8 variables):**
+  * **Identificación y clasificación:** `id_registro`, `sucursal`, `categoria`, `metodo_pago`.
+  * **Métricas operativas y comerciales:** `clientes_atendidos`, `tiempo_atencion_min`, `ingreso_venta`, `satisfaccion`.
+* **Enlace directo:** `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/dventas_sucursales.csv`
+
+### `ventas_detalle.csv`
+* **Descripción:** Registro detallado de 300 operaciones de venta en cinco categorías tecnológicas a través de dos canales comerciales (*Tienda* y *Online*), incluyendo variables de inversión publicitaria, descuentos y valoración del cliente.
+* **Contenido (8 variables):**
+  * **Identificación y clasificación:** `id_venta`, `categoria`, `canal`.
+  * **Variables comerciales y de desempeño:** `inversion_publicidad`, `descuento_pct`, `unidades`, `monto_venta`, `calificacion_cliente`.
+* **Enlace directo:** `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/ventas_detalle.csv`
