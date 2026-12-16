@@ -12,6 +12,7 @@ Repositorio centralizado de conjuntos de datos en formato CSV para prácticas ac
 | `ventas_mensuales.csv` | 36 × 7 | Sintético / Académico | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/ventas_mensuales.csv` |
 | `ventas_sucursales.csv` | 500 × 8 | Sintético / Académico | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/ventas_sucursales.csv` |
 | `ventas_detalle.csv` | 300 × 8 | Sintético / Académico | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/ventas_detalle.csv` |
+| `notas_estudiantes.csv` | 30 × 7 | Sintético / Académico | `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/notas_estudiantes.csv` |
 
 ---
 
@@ -53,3 +54,11 @@ Repositorio centralizado de conjuntos de datos en formato CSV para prácticas ac
   * **Identificación y clasificación:** `id_venta`, `categoria`, `canal`.
   * **Variables comerciales y de desempeño:** `inversion_publicidad`, `descuento_pct`, `unidades`, `monto_venta`, `calificacion_cliente`.
 * **Enlace directo:** `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/ventas_detalle.csv`
+
+### `notas_estudiantes.csv`
+* **Descripción:** Registro académico individual de 30 estudiantes (`E01` a `E30`) clasificados en cuatro perfiles de desempeño (*Alto*, *Medio*, *Riesgo* y *Atipico*), con indicadores de asistencia, dedicación semanal y calificación final.
+* **Contenido (7 variables):**
+  * **Identificación y clasificación:** `id_estudiante`, `perfil`.
+  * **Asistencia y dedicación:** `asistencia` (%), `horas_practicas` (horas/semana), `horas_estudio` (horas/semana), `faltas` (conteo).
+  * **Rendimiento:** `nota` (escala `0.0` – `10.0`).
+* **Enlace directo:** `https://raw.githubusercontent.com/IscoProjects/open-datasets/refs/heads/main/datasets/notas_estudiantes.csv`
